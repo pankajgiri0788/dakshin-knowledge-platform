@@ -1,0 +1,73 @@
+# =====================================================
+# Dakshin Knowledge Platform — .dockerignore
+# =====================================================
+
+# ---------- Git ----------
+.git
+.gitignore
+.gitattributes
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# ---------- Documentation (not needed in Docker images) ----------
+*.md
+LICENSE
+docs/
+architecture-diagrams/
+interview-knowledge-base/
+
+# ---------- CI/CD ----------
+.github/
+.gitlab-ci.yml
+Jenkinsfile
+
+# ---------- Build Output ----------
+target/
+build/
+out/
+dist/
+
+# ---------- Node.js ----------
+node_modules/
+npm-debug.log*
+
+# ---------- Environment & Secrets ----------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+
+# ---------- Docker ----------
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# ---------- OS Files ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- Terraform ----------
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# ---------- Temporary ----------
+*.tmp
+*.bak
+*.swp
+*~

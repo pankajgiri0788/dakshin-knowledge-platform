@@ -1,0 +1,134 @@
+# =====================================================
+# Dakshin Knowledge Platform — .gitignore
+# =====================================================
+
+# ---------- Java / JVM ----------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# ---------- Maven ----------
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ---------- Gradle (if used) ----------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ---------- IDE — IntelliJ IDEA ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+cmake-build-*/
+
+# ---------- IDE — Eclipse ----------
+.classpath
+.project
+.settings/
+bin/
+
+# ---------- IDE — VS Code ----------
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# ---------- IDE — NetBeans ----------
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ---------- OS Files ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Node.js (if frontend tools are used) ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# ---------- Environment & Secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.truststore
+application-local.yml
+application-local.properties
+application-secret.yml
+application-secret.properties
+
+# ---------- Docker ----------
+docker-compose.override.yml
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- Spring Boot ----------
+spring-shell.log
+
+# ---------- Test & Coverage ----------
+*.exec
+jacoco.exec
+/coverage/
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+
+# ---------- Terraform (if infra-as-code) ----------
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# ---------- Temporary & Backup ----------
+*.tmp
+*.bak
+*.swp
+*.swo
+*~

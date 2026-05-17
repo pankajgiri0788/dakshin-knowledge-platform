@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-key-authentication
+
+# ──────────────────────────────────────────────
+# API Key Configuration
+# ──────────────────────────────────────────────
+# In production, inject these via environment variables or a secrets manager.
+# Keys below are for local development only.
+app:
+  security:
+    api-key:
+      header-name: X-API-KEY
+      keys:
+        - name: admin-service
+          key: dakshin-admin-api-key-2026-xK9mP2vL
+          roles: ADMIN,USER
+        - name: read-only-client
+          key: dakshin-readonly-api-key-2026-qR7nT4wJ
+          roles: USER
+        - name: analytics-service
+          key: dakshin-analytics-api-key-2026-hY3bN8cF
+          roles: ANALYTICS,USER
+
+logging:
+  level:
+    com.dakshin.security.apikey: DEBUG
+    org.springframework.security: DEBUG

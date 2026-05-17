@@ -1,0 +1,79 @@
+# =====================================================
+# Dakshin Knowledge Platform — .gitattributes
+# =====================================================
+
+# ---------- Auto-detect text files and normalize line endings ----------
+* text=auto eol=lf
+
+# ---------- Source Code ----------
+*.java          text diff=java
+*.kt            text diff=kotlin
+*.groovy        text diff=java
+*.scala         text diff=java
+
+# ---------- Build ----------
+*.xml           text diff=html
+*.gradle        text diff=java
+*.properties    text
+pom.xml         text diff=html
+mvnw            text eol=lf
+mvnw.cmd        text eol=crlf
+
+# ---------- Web ----------
+*.html          text diff=html
+*.css           text diff=css
+*.js            text
+*.ts            text
+*.json          text
+*.yaml          text
+*.yml           text
+
+# ---------- Documentation ----------
+*.md            text diff=markdown
+*.txt           text
+LICENSE         text
+
+# ---------- Docker ----------
+Dockerfile      text
+docker-compose* text
+
+# ---------- Shell Scripts ----------
+*.sh            text eol=lf
+*.bash          text eol=lf
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+*.ps1           text eol=crlf
+
+# ---------- Binary Files (do not diff) ----------
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.ico           binary
+*.svg           text
+*.webp          binary
+*.pdf           binary
+*.jar           binary
+*.war           binary
+*.ear           binary
+*.class         binary
+*.drawio        text
+*.puml          text
+
+# ---------- Archives ----------
+*.zip           binary
+*.tar.gz        binary
+*.gz            binary
+*.7z            binary
+
+# ---------- Fonts ----------
+*.woff          binary
+*.woff2         binary
+*.ttf           binary
+*.eot           binary
+
+# ---------- Linguist (GitHub language detection) ----------
+docs/**         linguist-documentation
+*.md            linguist-documentation
+architecture-diagrams/** linguist-documentation
+interview-knowledge-base/** linguist-documentation

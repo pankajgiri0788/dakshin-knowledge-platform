@@ -1,0 +1,52 @@
+# =====================================================
+# Dakshin Knowledge Platform — EditorConfig
+# https://editorconfig.org
+# =====================================================
+
+root = true
+
+# ---------- Default for all files ----------
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# ---------- Java ----------
+[*.java]
+indent_size = 4
+
+# ---------- XML / POM ----------
+[*.xml]
+indent_size = 4
+
+# ---------- YAML ----------
+[*.{yml,yaml}]
+indent_size = 2
+
+# ---------- JSON ----------
+[*.json]
+indent_size = 2
+
+# ---------- Markdown ----------
+[*.md]
+trim_trailing_whitespace = false
+indent_size = 2
+
+# ---------- Properties ----------
+[*.properties]
+indent_size = 2
+
+# ---------- Shell Scripts ----------
+[*.{sh,bash}]
+indent_size = 2
+
+# ---------- Dockerfiles ----------
+[Dockerfile*]
+indent_size = 4
+
+# ---------- Makefiles ----------
+[Makefile]
+indent_style = tab
